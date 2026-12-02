@@ -1,0 +1,19 @@
+=== DoIt Debug Log Started 2026-12-02T01:35:39.667Z ===
+[01:35:39.668] INFO  [lifecycle] DoIt extension activating
+
+──────────────────── Bridge Initializing ────────────────────
+[01:35:39.669] INFO  [init] Workspace root: c:\Users\mikew\OneDrive\Desktop\git-practice
+[01:35:39.669] INFO  [init] Project roots: 1 folder(s) | {
+  "roots": [
+    "c:\\Users\\mikew\\OneDrive\\Desktop\\git-practice"
+  ]
+}
+[01:35:39.670] INFO  [init] Config loaded | {
+  "model": "glm-4.7-flash",
+  "baseUrl": "http://192.168.1.95:4000"
+}
+[01:35:40.980] INFO  [init] Resolved baseUrl=http://192.168.1.95:4000 apiKey source=EMPTY prefix=(empty)
+[01:35:40.981] INFO  [init] Registered 22 core tools
+[01:35:40.982] INFO  [init] Codebase indexing skipped (VS Code — use search_code instead)
+
+──────────────────── Bridge Ready ────────────────────
